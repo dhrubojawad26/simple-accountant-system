@@ -29,8 +29,8 @@
 
 ## How to Run
 1. Open the project in Eclipse.
-2. Run `Main.java` as a Java Application.
+2. Run `main.java` as a Java Application.
 
 ## Author
-**Zuvin Zawad**
+**Zuvin Zawad**<br>
 ID: 252-35-052
