@@ -1,4 +1,3 @@
-# Simple Accountant System
 <p align="center">
   <img src="images/diu.png" alt="Daffodil International University" height="90">
   &nbsp;&nbsp;&nbsp;
@@ -10,12 +9,14 @@
 <h1 align="center">Simple Accountant System</h1>
 
 <p align="center">
-  A beginner-friendly Java OOP project with a Swing GUI.<br>
+  A beginner-friendly Java OOP project with a small Swing GUI.<br>
   Built at Daffodil International University.
 </p>
 
-A beginner-friendly Java project with a small Swing GUI. It lets you create
-Savings and Current accounts, deposit, withdraw, and view all accounts.
+## Features
+- Create Savings and Current accounts
+- Deposit and withdraw money
+- View all accounts
 
 ## OOP Concepts Used
 - **Encapsulation:** private fields in `Account`, accessed through methods
@@ -24,12 +25,13 @@ Savings and Current accounts, deposit, withdraw, and view all accounts.
 - **Polymorphism:** each account type has its own `withdraw()` rule
 
 ## Account Rules
-- Savings: must keep a minimum balance of 500
-- Current: overdraft allowed down to -1000
+- **Savings:** must keep a minimum balance of 500
+- **Current:** overdraft allowed down to -1000
 
 ## How to Run
-Open the project in Eclipse and run `main.java`.
+1. Open the project in Eclipse.
+2. Run `Main.java` as a Java Application.
 
 ## Author
-Zuvin Zawad
-ID : 252-35-052
+**Zuvin Zawad**
+ID: 252-35-052
