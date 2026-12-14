@@ -14,7 +14,7 @@ Savings and Current accounts, deposit, withdraw, and view all accounts.
 - Current: overdraft allowed down to -1000
 
 ## How to Run
-Open the project in Eclipse and run `Main.java`.
+Open the project in Eclipse and run `main.java`.
 
 ## Author
 Zuvin Zawad
