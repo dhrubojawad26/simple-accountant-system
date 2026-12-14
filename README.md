@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="images/diu.png" alt="Daffodil International University" height="90">
-  &nbsp;&nbsp;&nbsp;
-  <img src="images/java.png" alt="Java" height="90">
-  &nbsp;&nbsp;&nbsp;
-  <img src="images/oop.png" alt="OOP" height="90">
+  <img src="https://img.shields.io/badge/Daffodil%20International%20University-0A3D91?style=for-the-badge" alt="DIU">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Concepts-OOP-2E8B57?style=for-the-badge" alt="OOP">
+  <img src="https://img.shields.io/badge/GUI-Swing-blue?style=for-the-badge" alt="Swing">
 </p>
 
 <h1 align="center">Simple Accountant System</h1>
