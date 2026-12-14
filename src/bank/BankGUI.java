@@ -14,7 +14,7 @@ public class BankGUI extends JFrame {
     private Bank bank = new Bank();
 
     public BankGUI() {
-        setTitle("Simple Accountent System");
+        setTitle("Simple Accountant System");
         setSize(650, 500);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
